@@ -5,7 +5,7 @@ const liveWebUrl = process.env.QUANTRA_WEB_URL || 'https://lifeos-command-centre
 
 const config: CapacitorConfig = {
   appId: isWebViewer ? 'app.quantra.webviewer' : 'app.quantra.standalone',
-  appName: 'Quantra',
+  appName: 'Spark Life OS',
   webDir: 'dist',
   ...(isWebViewer
     ? {

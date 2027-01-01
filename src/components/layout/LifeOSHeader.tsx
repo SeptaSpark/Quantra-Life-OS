@@ -116,7 +116,7 @@ export const LifeOSHeader: React.FC = () => {
             <button
               onClick={startTour}
               className="flex items-center gap-1 px-2 sm:px-3 py-1.5 sm:py-2 rounded-xl border border-[#a47b3c]/35 bg-[#faf6ef] text-[#866632] hover:bg-[#f5eee3] hover:border-[#a47b3c] text-xs font-bold transition-colors shadow-xs cursor-pointer group shrink-0 focus-visible:ring-2 focus-visible:ring-[#9e783e] focus-visible:outline-none touch-manipulation"
-              title="Take an Interactive Guided Tour of Quantra Life OS"
+              title="Take an Interactive Guided Tour of Spark Life OS"
               aria-label="Take an Interactive Guided Tour"
             >
               <Compass className="w-3.5 h-3.5 text-[#a47b3c] group-hover:rotate-45 transition-transform duration-300 shrink-0" aria-hidden="true" />

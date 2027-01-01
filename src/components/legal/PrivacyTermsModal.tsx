@@ -37,7 +37,7 @@ export const PrivacyTermsModal: React.FC<PrivacyTermsModalProps> = ({ isOpen, on
           <section className="space-y-1">
             <h4 className="font-extrabold text-[#243047]">1. Local-First &amp; Private Storage</h4>
             <p>
-              Quantra Life OS stores your financial, wellness, and productivity records locally on
+              Spark Life OS stores your financial, wellness, and productivity records locally on
               your device or inside your personal Google Drive private <code>appDataFolder</code>.
               Quantra cannot access your other Google Drive files.
             </p>
